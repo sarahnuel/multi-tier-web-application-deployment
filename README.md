@@ -77,6 +77,37 @@ After resuming the interrupted downloads, i successfully launched all five machi
 - Network Troubleshooting
 - Infrastructure Management
 
+## Database Server Setup (MariaDB)
+
+### Database Configuration and Verification
+
+Successfully installed and configured MariaDB on the db01 virtual machine.
+
+The following tasks were completed:
+
+- Installed MariaDB using the DNF package manager.
+- Started and enabled the MariaDB service.
+- Created the accounts database.
+- Configured local and remote user privileges.
+- Resolved SQL syntax and authentication errors.
+- Successfully authenticated as the database user.
+- Verified database creation using the SHOW DATABASES command.
+
+### Verification Screenshot
+
+![MariaDB Database Verification](screenshots/23-mariadb-database-verification.png)
+
+### Skills Demonstrated
+
+- Linux server administration
+- Database administration
+- SQL commands
+- User authentication and access control
+- Service management
+- Infrastructure troubleshooting
+
+**Status:** Database creation and local authentication successfully verified. Database schema import and remote connectivity testing are pending.
+
 ### Current Project Status 
 
 Infrastructure setup is complete. Service configuration, application deployment and end-to-end testing are in progress.

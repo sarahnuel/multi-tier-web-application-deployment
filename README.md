@@ -132,6 +132,7 @@ This milestone demonstrates practical experience in SQL file imports, database i
 
 ![Database Schema Import](screenshots/24-mariadb-database-schema-import.png)
 
+
 ### Database Data Verification
 
 Successfully verified the imported application data using SQL COUNT queries.
@@ -145,3 +146,14 @@ The verification confirmed:
 This demonstrates practical experience in database initialization, SQL queries and data validation without exposing sensitive user information.
 
 ![MariaDB Data Verification](screenshots/25-mariadb-data-verification.png)
+
+
+### Database Firewall Configuration
+
+Configured the firewalld service to allow MariaDB connections on TCP port 3306 specifically from the application server (app01).
+
+Implemented a permanent source-specific firewall rule and successfully verified the configuration.
+
+This demonstrates practical experience in network security, firewall management and restricted service access.
+
+![MariaDB Firewall Configuration](screenshots/26-mariadb-firewall-configuration.png)

@@ -157,3 +157,22 @@ Implemented a permanent source-specific firewall rule and successfully verified 
 This demonstrates practical experience in network security, firewall management and restricted service access.
 
 ![MariaDB Firewall Configuration](screenshots/26-mariadb-firewall-configuration.png)
+
+
+### Remote Database Connectivity Testing
+
+Successfully established remote database connectivity between the application server (app01) and the database server (db01).
+
+The following tasks were completed:
+
+- Verified hostname resolution between virtual machines.
+- Tested TCP connectivity on port 3306.
+- Installed the MariaDB client on the application server.
+- Successfully authenticated to the remote database.
+- Verified access to the role, user and user_role tables.
+
+![Remote Database Connectivity](screenshots/27-mariadb-remote-connectivity-verification.png)
+
+**Result:** MariaDB server configuration, database initialization and remote connectivity testing successfully completed.
+
+

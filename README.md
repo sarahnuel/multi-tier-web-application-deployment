@@ -115,5 +115,20 @@ Infrastructure setup is complete. Service configuration, application deployment 
 ### Project Acknowledgement 
 
 This project is base on guided VProfile DevOps course. This repository documents my practicals implementation, troubleshooting experience and technical learning. 
-|  
+
 Sarah Emmanuel
+
+### Database Schema Import
+
+Successfully imported the VProfile application database schema into the accounts database on the db01 virtual machine.
+
+Verified the database structure using the SHOW TABLES command, which confirmed the creation of three tables:
+
+- role
+- user
+- user_role
+
+This milestone demonstrates practical experience in SQL file imports, database initialization and schema verification.
+
+![Database Schema Import](screenshots/24-mariadb-database-schema-import.png)
+

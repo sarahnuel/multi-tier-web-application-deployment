@@ -132,3 +132,16 @@ This milestone demonstrates practical experience in SQL file imports, database i
 
 ![Database Schema Import](screenshots/24-mariadb-database-schema-import.png)
 
+### Database Data Verification
+
+Successfully verified the imported application data using SQL COUNT queries.
+
+The verification confirmed:
+
+- User table: 10 records
+- Role table: 1 record
+- User_role table: 10 records
+
+This demonstrates practical experience in database initialization, SQL queries and data validation without exposing sensitive user information.
+
+![MariaDB Data Verification](screenshots/25-mariadb-data-verification.png)

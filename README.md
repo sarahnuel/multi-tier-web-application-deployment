@@ -175,4 +175,112 @@ The following tasks were completed:
 
 **Result:** MariaDB server configuration, database initialization and remote connectivity testing successfully completed.
 
+## Challenges Encountered and Troubleshooting
+
+During the deployment of this multi-tier infrastructure, I encountered several technical challenges that strengthened my troubleshooting, system administration and problem-solving skills.
+
+### 1. Vagrant SSH Connection Timeout
+
+**Challenge:** Virtual machines experienced SSH connection timeouts during startup.
+
+**Troubleshooting and Resolution:**
+- Checked virtual machine status.
+- Investigated VirtualBox boot and resource allocation issues.
+- Reduced virtual CPU allocation from two CPUs to one.
+- Successfully established SSH connections.
+
+**Lesson Learned:** Understanding virtual machine resource allocation and boot behaviour is important when troubleshooting infrastructure connectivity.
+
+### 2. Incorrect Vagrant Working Directory
+
+**Challenge:** Vagrant could not locate the required virtual machine.
+
+**Resolution:**
+- Used `vagrant global-status` to identify the correct project directory.
+- Navigated to the appropriate directory.
+- Successfully established an SSH connection.
+
+**Lesson Learned:** Understanding working directories and execution environments is essential when managing infrastructure.
+
+### 3. Incorrect Command Execution Environment
+
+**Challenge:** The Vagrant command returned a command-not-found error when executed inside a Linux virtual machine.
+
+**Resolution:** Returned to the Windows Git Bash terminal and executed the command from the host environment.
+
+**Lesson Learned:** Understanding the difference between host and guest operating systems is essential in virtualized environments.
+
+### 4. MariaDB SQL Syntax and Authentication Errors
+
+**Challenge:** SQL syntax errors and authentication failures occurred during database configuration.
+
+**Resolution:**
+- Reviewed and corrected SQL statements.
+- Verified database credentials and user privileges.
+- Successfully authenticated to the database.
+
+**Lesson Learned:** Accurate SQL syntax and proper database access management are essential for reliable database administration.
+
+### 5. Empty Application Database
+
+**Challenge:** The accounts database was successfully created but contained no tables.
+
+**Resolution:**
+- Located the application database backup file.
+- Imported the database schema.
+- Verified the role, user and user_role tables.
+- Confirmed that the imported records were available.
+
+**Lesson Learned:** Database creation and database initialization are separate processes that require independent verification.
+
+### 6. Database Firewall and Network Configuration
+
+**Challenge:** The application server required controlled network access to the database server.
+
+**Resolution:**
+- Verified database listening port 3306.
+- Confirmed hostname resolution.
+- Configured a source-specific firewall rule for the application server.
+- Successfully tested TCP connectivity.
+
+**Lesson Learned:** Service availability, network connectivity and firewall permissions must be verified independently.
+
+### 7. Missing MariaDB Client
+
+**Challenge:** The MariaDB command was unavailable on the application server during remote database testing.
+
+**Resolution:**
+- Installed the MariaDB client using `dnf install mariadb -y`.
+- Verified the installed client version.
+- Successfully authenticated to the remote database.
+- Confirmed access to the application database tables.
+
+**Lesson Learned:** Successful network connectivity does not necessarily guarantee application-level connectivity. Required client software and authentication must also be verified.
+
+### 8. GitHub Documentation Issues
+
+**Challenge:** Some screenshots failed to display correctly because of incorrect image paths and duplicate file extensions.
+
+**Resolution:**
+- Verified uploaded filenames.
+- Corrected Markdown image references.
+- Updated and committed the documentation.
+
+**Lesson Learned:** Accurate file naming, repository organization and technical documentation are important aspects of DevOps workflows.
+
+## Skills Developed Through Troubleshooting
+
+- Linux system administration
+- Virtual machine management
+- Infrastructure troubleshooting
+- SSH connectivity troubleshooting
+- Database administration
+- SQL debugging
+- Network connectivity testing
+- Firewall configuration
+- Package and dependency management
+- Root cause investigation
+- GitHub repository management
+- Technical documentation
+
 

@@ -145,7 +145,7 @@ The verification confirmed:
 
 This demonstrates practical experience in database initialization, SQL queries and data validation without exposing sensitive user information.
 
-![MariaDB Data Verification](screenshots/25-mariadb-data-verification.png)
+![MariaDB Data Verification](screenshots/25-mariadb-data-verification.png.png)
 
 
 ### Database Firewall Configuration

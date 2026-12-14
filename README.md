@@ -95,7 +95,7 @@ The following tasks were completed:
 
 ### Verification Screenshot
 
-![MariaDB Database Verification](screenshots/25-mariadb-database-verification.png.png)
+![MariaDB Database Verification](https://github.com/sarahnuel/multi-tier-web-application-deployment/blob/main/screenshots/23-mariadb-database-verification.png.png)
 
 ### Skills Demonstrated
 

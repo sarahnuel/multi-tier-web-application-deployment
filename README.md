@@ -95,7 +95,7 @@ The following tasks were completed:
 
 ### Verification Screenshot
 
-![MariaDB Database Verification](screenshots/23-mariadb-database-verification.png)
+![MariaDB Database Verification](screenshots/23-mariadb-database-verification.png.png)
 
 ### Skills Demonstrated
 

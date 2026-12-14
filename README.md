@@ -130,7 +130,7 @@ Verified the database structure using the SHOW TABLES command, which confirmed t
 
 This milestone demonstrates practical experience in SQL file imports, database initialization and schema verification.
 
-![Database Schema Import](screenshots/24-mariadb-database-schema-import.png)
+![Database Schema Import](screenshots/24-mariadb-database-schema-import.png..png)
 
 
 ### Database Data Verification
@@ -156,7 +156,7 @@ Implemented a permanent source-specific firewall rule and successfully verified 
 
 This demonstrates practical experience in network security, firewall management and restricted service access.
 
-![MariaDB Firewall Configuration](screenshots/26-mariadb-firewall-configuration.png)
+![MariaDB Firewall Configuration](screenshots/26-mariadb-firewall-configuration.png.png)
 
 
 ### Remote Database Connectivity Testing
@@ -171,7 +171,7 @@ The following tasks were completed:
 - Successfully authenticated to the remote database.
 - Verified access to the role, user and user_role tables.
 
-![Remote Database Connectivity](screenshots/27-mariadb-remote-connectivity-verification.png)
+![Remote Database Connectivity](screenshots/27-mariadb-remote-connectivity-verification.png.png)
 
 **Result:** MariaDB server configuration, database initialization and remote connectivity testing successfully completed.
 

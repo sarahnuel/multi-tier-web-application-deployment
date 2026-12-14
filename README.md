@@ -29,7 +29,11 @@ This hands-on DevOps project focuses on deploying a multi-tier web application i
 
 ## Project Status
 
-in progress
+The deployment is in progress.
+
+- Provisioned and verified five Linux virtual machines using Vagrant and VirtualBox.
+- Configured MariaDB, imported the application database schema, and verified remote database connectivity.
+- Resolved a Memcached bind error on `mc01` and verified connectivity from `app01`.
 
 ## Author
 

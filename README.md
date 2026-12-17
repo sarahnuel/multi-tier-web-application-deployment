@@ -26,6 +26,7 @@ This hands-on DevOps project focuses on deploying a multi-tier web application i
 1. [Infrastructure setup](documentation/01-infrastructure-setup.md)
 2. [MariaDB database setup](documentation/02-mariadb-setup.md)
 3. [Memcached server setup](documentation/03-memcached-setup.md)
+4. [RabbitMQ setup](documentation/04-rabbitmq-setup.md)
 
 ## Project Status
 
